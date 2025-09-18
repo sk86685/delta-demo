@@ -1,2 +1,2 @@
 # delta-demo
-this is demo for git and gitub class
+This is demo for git and gitub class.
